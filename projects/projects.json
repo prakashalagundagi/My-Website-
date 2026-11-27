@@ -27,6 +27,20 @@
     "links": {
       "view": "https://prakashalagundagi.github.io/Password-Strength-Analyzer-/",
       "code": "https://github.com/prakashalagundagi/Password-Strength-Analyzer-"
-    }
+    },
+    {
+  title: "SugarcaneGuard AI",
+  description: "AI-powered sugarcane leaf disease detection platform using deep learning and computer vision to help farmers identify crop diseases and receive treatment guidance.",
+  image: "/images/sugarcaneguard.png",
+  technologies: [
+    "Python",
+    "MobileNetV2",
+    "Deep Learning",
+    "Computer Vision"
+  ],
+  category: "AI/ML",
+  github: "",
+  liveDemo: "YOUR_LIVE_WEBSITE_LINK"
+}
   }
 ]
