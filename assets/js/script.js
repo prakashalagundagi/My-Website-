@@ -156,8 +156,13 @@ function showProjects(projects) {
     let projectsContainer = document.querySelector("#work .box-container");
     let projectHTML = "";
 
-    const featuredProjectNames = ["Portfolio Website", "AI Resume Analyzer", "Password Strength Analyzer"];
-    const filteredProjects = projects.filter(project =>
+    const featuredProjectNames = [
+    "Portfolio Website",
+    "AI Resume Analyzer",
+    "Password Strength Analyzer",
+    "SugarcaneGuard AI"
+];
+const filteredProjects = projects.filter(project =>
         featuredProjectNames.includes(project.name)
     );
 
