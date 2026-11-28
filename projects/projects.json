@@ -32,7 +32,7 @@
   {
     "name": "SugarcaneGuard AI",
     "desc": "An AI-powered sugarcane leaf disease detection platform using MobileNetV2, deep learning and computer vision to identify crop diseases and provide treatment guidance to farmers.",
-    "image": "sugarcaneguard",
+    "image": "sugarcaneguard.png",
     "category": "ai",
     "links": {
       "view": "YOUR_LIVE_WEBSITE_LINK",
