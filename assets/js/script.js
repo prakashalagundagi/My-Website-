@@ -127,7 +127,7 @@ async function fetchData(type = "skills") {
     let response;
     type === "skills"
         ? response = await fetch("skills.json")
-        : response = await fetch("./projects/projects.json?v=20261128");
+        : response = await fetch("./projects/projects.json?v=20261129");
 
     if (!response.ok) {
         throw new Error(`Failed to fetch ${type}: ${response.status}`);
