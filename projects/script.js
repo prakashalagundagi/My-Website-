@@ -69,7 +69,7 @@ document.addEventListener('visibilitychange', function () {
 
 function getProjects() {
 
-    return fetch("projects.json?v=20261128")
+    return fetch("projects.json?v=20261129")
         .then(response => {
 
             if (!response.ok) {
